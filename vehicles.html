@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Veículos</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="sidebar">
+<h2>FleetControl</h2>
+<a href="dashboard.html">Dashboard</a>
+<a href="vehicles.html">Veículos</a>
+<a href="drivers.html">Motoristas</a>
+</div>
+
+<div class="main">
+<h1>Cadastro de Veículos</h1>
+
+<input id="placa" placeholder="Placa">
+<input id="modelo" placeholder="Modelo">
+<input id="ano" placeholder="Ano">
+<input id="km" placeholder="KM">
+
+<button onclick="addVehicle()">Cadastrar</button>
+
+<table>
+<thead>
+<tr>
+<th>Placa</th>
+<th>Modelo</th>
+<th>Ano</th>
+<th>KM</th>
+</tr>
+</thead>
+<tbody id="vehicleList"></tbody>
+</table>
+
+</div>
+
+<script src="js/vehicles.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Motoristas</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="sidebar">
+<h2>FleetControl</h2>
+<a href="dashboard.html">Dashboard</a>
+<a href="vehicles.html">Veículos</a>
+<a href="drivers.html">Motoristas</a>
+</div>
+
+<div class="main">
+<h1>Cadastro de Motoristas</h1>
+
+<input id="nome" placeholder="Nome">
+<input id="cnh" placeholder="CNH">
+
+<button onclick="addDriver()">Cadastrar</button>
+
+<table>
+<thead>
+<tr>
+<th>Nome</th>
+<th>CNH</th>
+</tr>
+</thead>
+<tbody id="driverList"></tbody>
+</table>
+
+</div>
+
+<script src="js/drivers.js"></script>
+</body>
+</html>
